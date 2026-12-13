@@ -1,8 +1,8 @@
 # Lantern Tide II — Walk, Cast, Collect
 
-![bounty](https://make.fun/badge/best-fishing-game-20261213-1200.svg)
-![rank](https://make.fun/badge/best-fishing-game-20261213-1200/dk1515122-lang/makefun-fishing-game-20261213/rank.svg)
-![reward](https://make.fun/badge/best-fishing-game-20261213-1200/dk1515122-lang/makefun-fishing-game-20261213/reward.svg)
+[![bounty](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/dk1515122-lang/makefun-fishing-game-20261213/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/dk1515122-lang/makefun-fishing-game-20261213/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
 
 A single-file canvas fishing game. No network, no libraries, no external assets —
 open `game/index.html` in a browser and play.
