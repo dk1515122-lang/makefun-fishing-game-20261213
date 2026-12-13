@@ -1,0 +1,6 @@
+[
+  { "name": "1-walk-cast.jpg", "query": "?shot=1&seed=7" },
+  { "name": "2-bite.jpg", "query": "?shot=2&seed=7" },
+  { "name": "3-reel.jpg", "query": "?shot=3&seed=7" },
+  { "name": "4-dex-ledger.jpg", "query": "?shot=4&seed=7" }
+]
